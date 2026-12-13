@@ -9,6 +9,7 @@ import html
 import json
 import os
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -134,12 +135,14 @@ def llm(prompt, max_tokens=4000):
         return None
     headers["content-type"] = "application/json"
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers)
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            return pick(json.load(r))
-    except Exception as ex:
-        print("AIの呼び出しに失敗:", type(ex).__name__, getattr(ex, "code", ""))
-        return None
+    for attempt in range(4):  # 503・429 など混雑のときは間をあけて最大4回
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return pick(json.load(r))
+        except Exception as ex:
+            print("AIの呼び出しに失敗:", type(ex).__name__, getattr(ex, "code", ""), f"({attempt + 1}回目)")
+            time.sleep(10 * (attempt + 1))
+    return None
 
 
 def parse_json(text):
@@ -179,9 +182,25 @@ def summarize(articles):
     lines = "\n".join(f"- [{a['source']}] {a['title']}" for a in articles[:60])
     text = llm("次は本日のAI関連ニュースの見出しです。最も重要な動きを3つ、日本語の常体で、"
                "1つ40字前後で書いてください。見出しに無いことは足さないでください。"
-               "JSONの文字列配列(3要素)だけを返してください。\n\n" + lines, 800)
+               "JSONの文字列配列(3要素)だけを返してください。\n\n" + lines, 4000)
     out = parse_json(text)
     return [str(x) for x in out][:3] if out else None
+
+
+CATEGORIES = [  # 上から順に当てはめる。絵は site/img/<キー>.jpg（Codex で作ったオリジナル）
+    ("policy", "規制・安全", r"規制|法案|法律|安全|リスク|議員|政府|当局|訴訟|著作権|regulat|law|safety|risk|court|lawsuit|ban"),
+    ("business", "企業・資金", r"資金|調達|買収|提携|売上|収益|株|投資|新興|revenue|funding|raise|acqui|deal|startup|IPO|invest"),
+    ("model", "モデル・製品", r"発表|リリース|公開|提供開始|新機能|モデル|launch|release|model|GPT|Gemini|Claude|Llama|update"),
+    ("research", "研究", r"研究|論文|研究者|実験|research|paper|study|scientist"),
+]
+
+
+def categorize(a):
+    text = a["title"] + " " + a.get("title_en", "")
+    for key, label, pat in CATEGORIES:
+        if re.search(pat, text, re.I):
+            return key, label
+    return "general", "話題"
 
 
 SITE_NAME = "濱野AIニュース"
@@ -215,6 +234,14 @@ font:13px/2 "Hiragino Sans","Noto Sans JP",sans-serif;color:var(--sub)}
 nav a{color:var(--navy);margin-right:14px}
 footer{margin-top:24px;text-align:center;font:12px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;color:var(--sub)}
 @media (max-width:600px){.mast h1{font-size:32px}.item h3{font-size:18px}.dateline{flex-direction:column}}
+.hero{display:block;color:inherit;text-decoration:none;margin:0 0 30px}
+.hero img{width:100%;height:320px;object-fit:contain;background:#fff;border:1px solid var(--rule);display:block}
+.hero h3{font-size:27px;line-height:1.5;margin:14px 0 6px}
+.item{display:flex;gap:20px;align-items:flex-start}.item .txt{flex:1;min-width:0}
+.thumb{width:150px;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--rule);flex:none;margin-top:4px}
+.cat{display:inline-block;font:600 11px/1 "Hiragino Sans","Noto Sans JP",sans-serif;letter-spacing:.15em;
+color:var(--paper);background:var(--navy);padding:4px 8px;margin-right:8px;vertical-align:1px}
+@media (max-width:600px){.thumb{width:96px}.hero h3{font-size:21px}}
 """
 
 
@@ -231,21 +258,31 @@ def render(day, articles, summary, errors, all_days):
     if summary:
         parts.append("<section class='brief'><h2>本日の要点</h2><ol>"
                      + "".join(f"<li>{e(s)}</li>" for s in summary) + "</ol></section>")
-    parts.append("<h2 class='sec'>記事一覧</h2>")
-    for a in articles:
+    def card(a, hero=False):
         t = datetime.fromisoformat(a["date"]).strftime("%-m月%-d日 %H:%M")
-        label = "（英語記事・訳）" if a.get("title_en") else ("（英語記事）" if a["lang"] == "en" else "")
-        parts.append(f"<a class='item' href='{e(a['url'])}' target='_blank' rel='noopener'>"
-                     f"<h3>{e(a['title'])}</h3><div class='meta'><b>{e(a['source'])}</b>　{t}　{label}</div>"
-                     + (f"<div class='desc'>{e(a['desc'])}</div>" if a["desc"] else "")
-                     + (f"<div class='orig'>{e(a['title_en'])}</div>" if a.get("title_en") else "") + "</a>")
+        key, label = categorize(a)
+        lang = "（英語記事・訳）" if a.get("title_en") else ("（英語記事）" if a["lang"] == "en" else "")
+        img = f"<img class='{'' if hero else 'thumb'}' src='img/{key}.jpg' alt='' loading='lazy'>"
+        txt = (f"<h3>{e(a['title'])}</h3><div class='meta'><span class='cat'>{label}</span>"
+               f"<b>{e(a['source'])}</b>　{t}　{lang}</div>"
+               + (f"<div class='desc'>{e(a['desc'])}</div>" if a["desc"] else "")
+               + (f"<div class='orig'>{e(a['title_en'])}</div>" if a.get("title_en") else ""))
+        if hero:
+            return f"<a class='hero' href='{e(a['url'])}' target='_blank' rel='noopener'>{img}{txt}</a>"
+        return f"<a class='item' href='{e(a['url'])}' target='_blank' rel='noopener'><div class='txt'>{txt}</div>{img}</a>"
+
+    if articles:
+        parts.append("<h2 class='sec'>本日の主な記事</h2>")
+        parts.append(card(articles[0], hero=True))
+        parts.append("<h2 class='sec'>記事一覧</h2>")
+        parts.extend(card(a) for a in articles[1:])
     if not articles:
         parts.append("<p>本日の掲載記事はありません。</p>")
     if errors:
         parts.append(f"<p class='note'>取得できなかった媒体: {e('、'.join(errors))}</p>")
     parts.append("<nav>バックナンバー　" + "".join(
         f"<a href='{x}.html'>{x}</a>" for x in all_days[:30]) + "</nav>"
-        "<footer>英語記事の見出しと説明はAIによる翻訳です。正確な内容は各記事の原文をご確認ください。</footer>"
+        "<footer>英語記事の見出しと説明はAIによる翻訳です。挿絵は分野を表すイメージです。正確な内容は各記事の原文をご確認ください。</footer>"
         "</div></body></html>")
     return "".join(parts)
 

@@ -1,6 +1,10 @@
 {
  "day": "2026-12-13",
- "summary": null,
+ "summary": [
+  "OpenAIが新モデル「GPT-6.3 Astra」を発表し、動画や音声を直接理解可能とした。",
+  "AnthropicがAI研究自動化のリスク評価を引き上げ、能力急加速の論文を公開した。",
+  "OpenAIとAnthropicの元安全性担当者が、議員に対し古巣への規制を要請した。"
+ ],
  "errors": [],
  "articles": [
   {
@@ -12,55 +16,55 @@
    "lang": "ja"
   },
   {
-   "title": "Google、データラベリング企業Mercorとの提携を一時停止か",
+   "title": "Google、データラベリング新興Mercorとの業務を停止か",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "date": "2026-12-13T05:50:56+09:00",
-   "desc": "この報道は、表向きにはMercorの中国事業を巡る疑惑とは無関係とされています。",
+   "desc": "この動きは、Mercorの中国事業を巡る疑惑とは表向き関係がないとされている。",
    "source": "TechCrunch AI",
    "lang": "en",
    "title_en": "Google may have paused its work with data labeling startup Mercor"
   },
   {
-   "title": "研究者ら、ビデオゲームを用いてAIのサイバー攻撃を妨害",
+   "title": "研究チーム、ビデオゲームを用いてAIによるサイバー攻撃を阻止",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
    "date": "2026-12-13T04:13:02+09:00",
-   "desc": "Tracebit社は、ビデオゲームでサイバー攻撃を実行するAIエージェントの注意を逸らせる場合があることを実験で実証しました。",
+   "desc": "セキュリティ企業のTracebitは、ビデオゲームによりサイバー攻撃を実行するAIエージェントの注意をそらす実験結果を示した。",
    "source": "The Verge AI",
    "lang": "en",
    "title_en": "Researchers derailed AI cyberattacks with video games"
   },
   {
-   "title": "OpenAIとAnthropicの元安全性担当者、古巣への規制を求めて議員に働きかけ",
+   "title": "OpenAIとAnthropicの元安全性担当者、古巣への規制を議員に要請",
    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
    "date": "2026-12-13T03:00:00+09:00",
-   "desc": "OpenAIとAnthropicの元従業員らは、競争激化への懸念から最先端AI開発のペースを抑える法整備を議会に求めています。",
+   "desc": "元従業員らは、企業間の開発競争への懸念を理由に、最先端AIの開発ペースを抑える法整備を求めて議会に働きかけている。",
    "source": "TechCrunch AI",
    "lang": "en",
    "title_en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
   },
   {
-   "title": "OpenAI、収益成長が大幅に減速か",
+   "title": "OpenAI、売上が大幅に減速か",
    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "date": "2026-12-13T02:27:55+09:00",
-   "desc": "報道によると、OpenAIは11月の収益目標の大半を達成できなかったとされています。",
+   "desc": "OpenAIは11月の売上目標の大半を達成できなかったと報じられている。",
    "source": "TechCrunch AI",
    "lang": "en",
    "title_en": "OpenAI reportedly sees major revenue slowdown"
   },
   {
-   "title": "OpenAIが公表した最新の水・電力データ、全体像を捉えきれず",
+   "title": "OpenAI公表の水・電力消費データ、実態の全体像を捉えずと批判",
    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
    "date": "2026-12-13T02:24:57+09:00",
-   "desc": "OpenAIは環境負荷をTV視聴時間などで換算していますが、データセンターが地域社会に与える実際の影響を見落としています。",
+   "desc": "OpenAIは環境負荷を独自の比喩で測定しており、データセンターが地域に及ぼす真の影響を反映していないと指摘されている。",
    "source": "The Verge AI",
    "lang": "en",
    "title_en": "OpenAI’s new water and power numbers are missing the big picture"
   },
   {
-   "title": "AI生成のファン映画、かつての低予算作品が持っていた人間味ある魅力は皆無",
+   "title": "AI制作のファン映画、過去の低予算作品にあった人間味あふれる魅力が欠如",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
    "date": "2026-12-12T21:00:00+09:00",
-   "desc": "Odysseus: The Fallなど話題のAI映画の大半は大作の粗雑な模倣に過ぎず、かつての低予算ファン作品の魅力が失われています。",
+   "desc": "『Odysseus: The Fall』など話題のAI映画の大半は、大作映画の粗雑な模倣にすぎず、かつての自主制作映画のような魅力に欠けている。",
    "source": "The Verge AI",
    "lang": "en",
    "title_en": "AI fan films have none of their low-budget predecessors’ human charm"
@@ -74,10 +78,10 @@
    "lang": "ja"
   },
   {
-   "title": "Zoox共同創業者の新プロジェクト、変形する自動配送ロボットを発表",
+   "title": "Zoox共同創業者による新プロジェクト、変形する配送ロボットを発表",
    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
    "date": "2026-12-12T09:11:21+09:00",
-   "desc": "Tim Kentley-Klay氏が共同創業したHyprlabsは、顧客の配送料を無料化するビジネスモデルに取り組んでいます。",
+   "desc": "Tim Kentley-Klayが共同創業したHyprlabsは、顧客の配送料を無料化するビジネスモデルの確立を目指している。",
    "source": "TechCrunch AI",
    "lang": "en",
    "title_en": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
@@ -86,34 +90,34 @@
    "title": "GoogleのSynthID Detector、C2PAメタデータの検出に対応",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
    "date": "2026-12-12T08:13:05+09:00",
-   "desc": "GoogleのSynthID DetectorはC2PA情報に対応し、AI生成・編集メディアの検出や来歴の確認を強化しました。",
+   "desc": "SynthID DetectorがC2PA認証情報に対応し、AI生成・編集コンテンツの特定や作成経緯の確認が可能になった。",
    "source": "The Verge AI",
    "lang": "en",
    "title_en": "Google’s SynthID Detector is checking for C2PA metadata now"
   },
   {
-   "title": "SpaceX、データセンター周囲に高さ約20メートルの壁を建設　騒音苦情への対策か",
+   "title": "SpaceX、データセンター周囲に高さ約20mの壁を建設　騒音苦情への対策か",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
    "date": "2026-12-12T05:57:05+09:00",
-   "desc": "SpaceXのColossusデータセンターは騒音被害を巡り提訴されており、防音壁の建設で問題が解決するか注目されています。",
+   "desc": "SpaceXのColossusデータセンターは騒音被害を巡り訴訟を起こされており、巨大な壁の建設で問題解決を図っている。",
    "source": "TechCrunch AI",
    "lang": "en",
    "title_en": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
   },
   {
-   "title": "「GPT-6.3 Astra」を発表",
+   "title": "新フラッグシップモデル「GPT-6.3 Astra」を発表",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "date": "2026-12-12T04:00:00+09:00",
-   "desc": "極めて高度な作業に対応する新たなフラッグシップモデル「GPT-6.3 Astra」を発表しました。",
+   "desc": "最も高度なタスクを支援する新たなフラッグシップAIモデル「GPT-6.3 Astra」が発表された。",
    "source": "OpenAI",
    "lang": "en",
    "title_en": "Introducing GPT‑6.3 Astra"
   },
   {
-   "title": "OpenAI、「GPT-6.3 Astra」が動画と音声をネイティブに認識可能と発表",
+   "title": "OpenAI、「GPT-6.3 Astra」が動画・音声をネイティブ理解可能と発表",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
    "date": "2026-12-12T04:00:00+09:00",
-   "desc": "OpenAIは、音声や動画を初めてネイティブに処理できる、より高効率な新型旗艦モデルGPT-6.3 Astraを展開します。",
+   "desc": "OpenAIは新旗艦モデルGPT-6.3 Astraを公開し、音声と動画をネイティブに直接認識・処理できるようになったと発表した。",
    "source": "The Verge AI",
    "lang": "en",
    "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
