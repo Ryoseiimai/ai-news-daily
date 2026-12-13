@@ -109,78 +109,137 @@ def collect(now):
     return uniq, errors
 
 
+def llm(prompt, max_tokens=4000):
+    """文章を作るAIを呼ぶ。ANTHROPIC_API_KEY があれば Claude、無ければ GitHub Models（Actions の GITHUB_TOKEN で無料枠）。"""
+    if os.environ.get("ANTHROPIC_API_KEY"):
+        url = "https://api.anthropic.com/v1/messages"
+        body = {"model": os.environ.get("SUMMARY_MODEL", "claude-sonnet-5-5"), "max_tokens": max_tokens,
+                "messages": [{"role": "user", "content": prompt}]}
+        headers = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}
+        pick = lambda r: r["content"][0]["text"]
+    elif os.environ.get("GITHUB_TOKEN"):
+        url = "https://models.github.ai/inference/chat/completions"
+        body = {"model": os.environ.get("GH_MODEL", "openai/gpt-4.1-mini"), "max_tokens": max_tokens,
+                "messages": [{"role": "user", "content": prompt}]}
+        headers = {"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"]}
+        pick = lambda r: r["choices"][0]["message"]["content"]
+    else:
+        return None
+    headers["content-type"] = "application/json"
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return pick(json.load(r))
+    except Exception as ex:
+        print("AIの呼び出しに失敗:", type(ex).__name__, getattr(ex, "code", ""))
+        return None
+
+
+def parse_json(text):
+    m = re.search(r"\[.*\]", text or "", re.S)
+    try:
+        return json.loads(m.group(0)) if m else None
+    except ValueError:
+        return None
+
+
+def translate(articles):
+    """英語の記事の見出しと説明を日本語にする。元の見出しは title_en に残す。"""
+    en = [a for a in articles if a["lang"] == "en" and "title_en" not in a]
+    if not en:
+        return
+    src = [{"i": i, "title": a["title"], "desc": a["desc"]} for i, a in enumerate(en)]
+    out = parse_json(llm(
+        "次のJSON配列は英語のニュース記事の見出し(title)と説明(desc)です。"
+        "報道機関の見出しとして自然な日本語に訳し、同じ形のJSON配列だけを返してください。"
+        "固有名詞(会社名・製品名・人名)は原語のまま残してください。説明は80字以内にまとめてください。\n\n"
+        + json.dumps(src, ensure_ascii=False)))
+    if not out:
+        return
+    for row in out:
+        try:
+            a = en[int(row["i"])]
+        except (KeyError, ValueError, IndexError, TypeError):
+            continue
+        if row.get("title"):
+            a["title_en"], a["title"] = a["title"], row["title"]
+            a["desc"] = row.get("desc") or a["desc"]
+
+
 def summarize(articles):
-    """ANTHROPIC_API_KEY があるときだけ、日本語の3行まとめを作る。"""
-    key = os.environ.get("ANTHROPIC_API_KEY")
-    if not key or not articles:
+    if not articles:
         return None
     lines = "\n".join(f"- [{a['source']}] {a['title']}" for a in articles[:60])
-    body = json.dumps({
-        "model": os.environ.get("SUMMARY_MODEL", "claude-sonnet-5-5"),
-        "max_tokens": 600,
-        "messages": [{"role": "user", "content":
-            "次は今日のAI関連ニュースの見出しです。いちばん大事な動きを、日本語で3つ、"
-            "1つ40字前後の箇条書きで書いてください。見出しに無いことは足さないでください。"
-            "箇条書きの3行だけを返してください。\n\n" + lines}],
-    }).encode()
-    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
-        "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            text = json.load(r)["content"][0]["text"]
-    except Exception as ex:
-        print("まとめの作成に失敗:", type(ex).__name__)
-        return None
-    return [l.lstrip("-・* ").strip() for l in text.splitlines() if l.strip()][:3]
+    text = llm("次は本日のAI関連ニュースの見出しです。最も重要な動きを3つ、日本語の常体で、"
+               "1つ40字前後で書いてください。見出しに無いことは足さないでください。"
+               "JSONの文字列配列(3要素)だけを返してください。\n\n" + lines, 800)
+    out = parse_json(text)
+    return [str(x) for x in out][:3] if out else None
 
+
+SITE_NAME = "濱野AIニュース"
+WEEK = "月火水木金土日"
 
 CSS = """
-:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--text:#e8eaf0;--sub:#9aa3b2;--accent:#7aa2ff}
-@media (prefers-color-scheme: light){:root{--bg:#f6f7f9;--card:#fff;--line:#e3e6ec;--text:#16181d;--sub:#5b6472;--accent:#2f5fd0}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);
-font:16px/1.7 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
-.wrap{max-width:820px;margin:0 auto;padding:32px 20px 64px}
-header h1{font-size:28px;margin:0}header p{color:var(--sub);margin:4px 0 0}
-.summary{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
-border-radius:10px;padding:16px 20px;margin:24px 0}
-.summary h2{font-size:15px;margin:0 0 8px;color:var(--accent)}.summary ol{margin:0;padding-left:20px}
-.stats{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
-.chip{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--sub)}
-.item{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;
-padding:14px 18px;margin:10px 0;color:inherit;text-decoration:none}
-.item:hover{border-color:var(--accent)}.item h3{font-size:17px;margin:0 0 4px;line-height:1.5}
-.meta{font-size:13px;color:var(--sub)}.desc{font-size:14px;color:var(--sub);margin-top:4px}
-.tag{font-size:11px;border:1px solid var(--accent);color:var(--accent);border-radius:4px;padding:0 5px;margin-right:6px}
-nav{margin-top:40px;border-top:1px solid var(--line);padding-top:16px}nav a{color:var(--accent);margin-right:12px}
+:root{--paper:#fbfaf7;--ink:#14171c;--sub:#5d636d;--rule:#d9d5cc;--navy:#1b2a44;--gold:#9a7b3f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.85 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
+.wrap{max-width:860px;margin:0 auto;padding:40px 24px 72px}
+.mast{text-align:center;border-top:3px double var(--navy);border-bottom:1px solid var(--navy);padding:22px 0 14px}
+.mast .kicker{font:600 12px/1 "Hiragino Sans","Noto Sans JP",sans-serif;letter-spacing:.35em;color:var(--gold)}
+.mast h1{font-size:44px;letter-spacing:.12em;margin:10px 0 6px;color:var(--navy);font-weight:700}
+.dateline{display:flex;justify-content:space-between;font:13px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;
+color:var(--sub);border-bottom:1px solid var(--rule);padding:8px 2px;margin-bottom:28px}
+.brief{border:1px solid var(--navy);padding:18px 24px 14px;margin-bottom:36px;background:#fff}
+.brief h2,.sec{font:700 13px/1 "Hiragino Sans","Noto Sans JP",sans-serif;letter-spacing:.3em;color:var(--navy);margin:0 0 12px}
+.brief ol{margin:0;padding-left:1.4em}.brief li{margin:4px 0;font-size:17px}
+.sec{border-bottom:2px solid var(--navy);padding-bottom:10px;margin:0 0 4px}
+.item{display:block;padding:18px 0;border-bottom:1px solid var(--rule);color:inherit;text-decoration:none}
+.item:hover h3{color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+.item h3{font-size:20px;line-height:1.55;margin:0 0 6px;font-weight:700}
+.meta{font:12.5px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;color:var(--sub);letter-spacing:.04em}
+.meta b{color:var(--navy);font-weight:600}
+.desc{font-size:15px;color:#3a3f47;margin-top:6px}
+.orig{font:italic 13px/1.5 Georgia,"Times New Roman",serif;color:var(--sub);margin-top:4px}
+.note{font:12.5px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;color:var(--sub);margin-top:20px}
+nav{margin-top:44px;border-top:3px double var(--navy);padding-top:14px;
+font:13px/2 "Hiragino Sans","Noto Sans JP",sans-serif;color:var(--sub)}
+nav a{color:var(--navy);margin-right:14px}
+footer{margin-top:24px;text-align:center;font:12px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;color:var(--sub)}
+@media (max-width:600px){.mast h1{font-size:32px}.item h3{font-size:18px}.dateline{flex-direction:column}}
 """
 
 
 def render(day, articles, summary, errors, all_days):
     e = html.escape
-    counts = {}
-    for a in articles:
-        counts[a["source"]] = counts.get(a["source"], 0) + 1
+    d = datetime.strptime(day, "%Y-%m-%d")
+    jday = f"{d.year}年{d.month}月{d.day}日（{WEEK[d.weekday()]}）"
+    srcs = sorted({a["source"] for a in articles})
     parts = [f"<!DOCTYPE html><html lang='ja'><head><meta charset='utf-8'>"
              f"<meta name='viewport' content='width=device-width,initial-scale=1'>"
-             f"<title>AIニュース {day}</title><style>{CSS}</style></head><body><div class='wrap'>",
-             f"<header><h1>今日のAIニュース</h1><p>{day}（日本時間）・{len(articles)}本</p></header>"]
+             f"<title>{SITE_NAME}　{jday}</title><style>{CSS}</style></head><body><div class='wrap'>",
+             f"<header class='mast'><div class='kicker'>DAILY AI BRIEFING</div><h1>{SITE_NAME}</h1></header>",
+             f"<div class='dateline'><span>{jday}　朝刊</span><span>掲載 {len(articles)} 本・{len(srcs)} 媒体</span></div>"]
     if summary:
-        parts.append("<section class='summary'><h2>3行まとめ</h2><ol>"
+        parts.append("<section class='brief'><h2>本日の要点</h2><ol>"
                      + "".join(f"<li>{e(s)}</li>" for s in summary) + "</ol></section>")
-    parts.append("<div class='stats'>" + "".join(
-        f"<span class='chip'>{e(k)} {v}</span>" for k, v in counts.items()) + "</div>")
+    parts.append("<h2 class='sec'>記事一覧</h2>")
     for a in articles:
-        t = datetime.fromisoformat(a["date"]).strftime("%m/%d %H:%M")
-        tag = "<span class='tag'>英語</span>" if a["lang"] == "en" else ""
+        t = datetime.fromisoformat(a["date"]).strftime("%-m月%-d日 %H:%M")
+        label = "（英語記事・訳）" if a.get("title_en") else ("（英語記事）" if a["lang"] == "en" else "")
         parts.append(f"<a class='item' href='{e(a['url'])}' target='_blank' rel='noopener'>"
-                     f"<h3>{e(a['title'])}</h3><div class='meta'>{tag}{e(a['source'])}・{t}</div>"
-                     + (f"<div class='desc'>{e(a['desc'])}</div>" if a["desc"] else "") + "</a>")
+                     f"<h3>{e(a['title'])}</h3><div class='meta'><b>{e(a['source'])}</b>　{t}　{label}</div>"
+                     + (f"<div class='desc'>{e(a['desc'])}</div>" if a["desc"] else "")
+                     + (f"<div class='orig'>{e(a['title_en'])}</div>" if a.get("title_en") else "") + "</a>")
     if not articles:
-        parts.append("<p>この期間の記事はありませんでした。</p>")
+        parts.append("<p>本日の掲載記事はありません。</p>")
     if errors:
-        parts.append(f"<p class='meta'>取得できなかった所: {e('、'.join(errors))}</p>")
-    parts.append("<nav>過去の日: " + "".join(
-        f"<a href='{d}.html'>{d}</a>" for d in all_days[:30]) + "</nav></div></body></html>")
+        parts.append(f"<p class='note'>取得できなかった媒体: {e('、'.join(errors))}</p>")
+    parts.append("<nav>バックナンバー　" + "".join(
+        f"<a href='{x}.html'>{x}</a>" for x in all_days[:30]) + "</nav>"
+        "<footer>英語記事の見出しと説明はAIによる翻訳です。正確な内容は各記事の原文をご確認ください。</footer>"
+        "</div></body></html>")
     return "".join(parts)
 
 
@@ -188,6 +247,7 @@ def main():
     now = datetime.now(JST)
     day = now.strftime("%Y-%m-%d")
     articles, errors = collect(now)
+    translate(articles)
     summary = summarize(articles)
     SITE.mkdir(exist_ok=True)
     DATA.mkdir(exist_ok=True)
