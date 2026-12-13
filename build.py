@@ -235,7 +235,7 @@ nav a{color:var(--navy);margin-right:14px}
 footer{margin-top:24px;text-align:center;font:12px/1.6 "Hiragino Sans","Noto Sans JP",sans-serif;color:var(--sub)}
 @media (max-width:600px){.mast h1{font-size:32px}.item h3{font-size:18px}.dateline{flex-direction:column}}
 .hero{display:block;color:inherit;text-decoration:none;margin:0 0 30px}
-.hero img{width:100%;height:320px;object-fit:contain;background:#fff;border:1px solid var(--rule);display:block}
+.hero img{width:100%;height:320px;object-fit:contain;background:#f8f6f1;border:1px solid var(--rule);display:block}
 .hero h3{font-size:27px;line-height:1.5;margin:14px 0 6px}
 .item{display:flex;gap:20px;align-items:flex-start}.item .txt{flex:1;min-width:0}
 .thumb{width:150px;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--rule);flex:none;margin-top:4px}
