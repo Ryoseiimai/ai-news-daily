@@ -110,13 +110,20 @@ def collect(now):
 
 
 def llm(prompt, max_tokens=4000):
-    """文章を作るAIを呼ぶ。ANTHROPIC_API_KEY があれば Claude、無ければ GitHub Models（Actions の GITHUB_TOKEN で無料枠）。"""
+    """文章を作るAIを呼ぶ。鍵のある物を Claude → Gemini → GitHub Models の順に使う（2026-12 時点で GitHub Models は応答が "OK" だけで使えなかった）。"""
     if os.environ.get("ANTHROPIC_API_KEY"):
         url = "https://api.anthropic.com/v1/messages"
         body = {"model": os.environ.get("SUMMARY_MODEL", "claude-sonnet-5-5"), "max_tokens": max_tokens,
                 "messages": [{"role": "user", "content": prompt}]}
         headers = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}
         pick = lambda r: r["content"][0]["text"]
+    elif os.environ.get("GEMINI_API_KEY"):
+        url = ("https://generativelanguage.googleapis.com/v1beta/models/"
+               + os.environ.get("GEMINI_MODEL", "gemini-flash-latest") + ":generateContent")
+        body = {"contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"maxOutputTokens": max_tokens}}
+        headers = {"x-goog-api-key": os.environ["GEMINI_API_KEY"]}
+        pick = lambda r: r["candidates"][0]["content"]["parts"][0]["text"]
     elif os.environ.get("GITHUB_TOKEN"):
         url = "https://models.github.ai/inference/chat/completions"
         body = {"model": os.environ.get("GH_MODEL", "openai/gpt-4.1-mini"), "max_tokens": max_tokens,

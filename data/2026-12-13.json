@@ -12,52 +12,58 @@
    "lang": "ja"
   },
   {
-   "title": "Google may have paused its work with data labeling startup Mercor",
+   "title": "Google、データラベリング企業Mercorとの提携を一時停止か",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "date": "2026-12-13T05:50:56+09:00",
-   "desc": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "desc": "この報道は、表向きにはMercorの中国事業を巡る疑惑とは無関係とされています。",
    "source": "TechCrunch AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "Google may have paused its work with data labeling startup Mercor"
   },
   {
-   "title": "Researchers derailed AI cyberattacks with video games",
+   "title": "研究者ら、ビデオゲームを用いてAIのサイバー攻撃を妨害",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
    "date": "2026-12-13T04:13:02+09:00",
-   "desc": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, re",
+   "desc": "Tracebit社は、ビデオゲームでサイバー攻撃を実行するAIエージェントの注意を逸らせる場合があることを実験で実証しました。",
    "source": "The Verge AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "Researchers derailed AI cyberattacks with video games"
   },
   {
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "title": "OpenAIとAnthropicの元安全性担当者、古巣への規制を求めて議員に働きかけ",
    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
    "date": "2026-12-13T03:00:00+09:00",
-   "desc": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the ",
+   "desc": "OpenAIとAnthropicの元従業員らは、競争激化への懸念から最先端AI開発のペースを抑える法整備を議会に求めています。",
    "source": "TechCrunch AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
   },
   {
-   "title": "OpenAI reportedly sees major revenue slowdown",
+   "title": "OpenAI、収益成長が大幅に減速か",
    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "date": "2026-12-13T02:27:55+09:00",
-   "desc": "OpenAI reportedly missed most of its revenue targets in November.",
+   "desc": "報道によると、OpenAIは11月の収益目標の大半を達成できなかったとされています。",
    "source": "TechCrunch AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "OpenAI reportedly sees major revenue slowdown"
   },
   {
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "title": "OpenAIが公表した最新の水・電力データ、全体像を捉えきれず",
    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
    "date": "2026-12-13T02:24:57+09:00",
-   "desc": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technic",
+   "desc": "OpenAIは環境負荷をTV視聴時間などで換算していますが、データセンターが地域社会に与える実際の影響を見落としています。",
    "source": "The Verge AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "OpenAI’s new water and power numbers are missing the big picture"
   },
   {
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "title": "AI生成のファン映画、かつての低予算作品が持っていた人間味ある魅力は皆無",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
    "date": "2026-12-12T21:00:00+09:00",
-   "desc": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how ",
+   "desc": "Odysseus: The Fallなど話題のAI映画の大半は大作の粗雑な模倣に過ぎず、かつての低予算ファン作品の魅力が失われています。",
    "source": "The Verge AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "AI fan films have none of their low-budget predecessors’ human charm"
   },
   {
    "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
@@ -68,44 +74,49 @@
    "lang": "ja"
   },
   {
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "title": "Zoox共同創業者の新プロジェクト、変形する自動配送ロボットを発表",
    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
    "date": "2026-12-12T09:11:21+09:00",
-   "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "desc": "Tim Kentley-Klay氏が共同創業したHyprlabsは、顧客の配送料を無料化するビジネスモデルに取り組んでいます。",
    "source": "TechCrunch AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "Zoox co-founder’s newest project is a shape-shifting delivery robot"
   },
   {
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "title": "GoogleのSynthID Detector、C2PAメタデータの検出に対応",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
    "date": "2026-12-12T08:13:05+09:00",
-   "desc": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it w",
+   "desc": "GoogleのSynthID DetectorはC2PA情報に対応し、AI生成・編集メディアの検出や来歴の確認を強化しました。",
    "source": "The Verge AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "Google’s SynthID Detector is checking for C2PA metadata now"
   },
   {
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "title": "SpaceX、データセンター周囲に高さ約20メートルの壁を建設　騒音苦情への対策か",
    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
    "date": "2026-12-12T05:57:05+09:00",
-   "desc": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "desc": "SpaceXのColossusデータセンターは騒音被害を巡り提訴されており、防音壁の建設で問題が解決するか注目されています。",
    "source": "TechCrunch AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
   },
   {
-   "title": "Introducing GPT‑6.3 Astra",
+   "title": "「GPT-6.3 Astra」を発表",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "date": "2026-12-12T04:00:00+09:00",
-   "desc": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "desc": "極めて高度な作業に対応する新たなフラッグシップモデル「GPT-6.3 Astra」を発表しました。",
    "source": "OpenAI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "Introducing GPT‑6.3 Astra"
   },
   {
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "title": "OpenAI、「GPT-6.3 Astra」が動画と音声をネイティブに認識可能と発表",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
    "date": "2026-12-12T04:00:00+09:00",
-   "desc": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. N",
+   "desc": "OpenAIは、音声や動画を初めてネイティブに処理できる、より高効率な新型旗艦モデルGPT-6.3 Astraを展開します。",
    "source": "The Verge AI",
-   "lang": "en"
+   "lang": "en",
+   "title_en": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
   }
  ]
 }

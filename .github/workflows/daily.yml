@@ -19,6 +19,7 @@ jobs:
       - run: python3 build.py
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # 無くても見出しだけで動く
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # Gemini の無料枠で翻訳とまとめを作る
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # GitHub Models で翻訳とまとめを作る
       - name: 日ごとの記録を残す
         run: |
