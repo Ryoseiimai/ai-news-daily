@@ -1,0 +1,375 @@
+{
+ "day": "2026-12-16",
+ "summary": null,
+ "errors": [],
+ "articles": [
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "date": "2026-12-16T00:47:52+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "date": "2026-12-16T00:13:08+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "date": "2026-12-16T00:11:14+09:00",
+   "desc": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-16T00:00:00+09:00",
+   "desc": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "date": "2026-12-15T23:00:00+09:00",
+   "desc": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "date": "2026-12-15T23:00:00+09:00",
+   "desc": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "date": "2026-12-15T21:41:58+09:00",
+   "desc": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Claude now lets you create widgets on iOS and Android",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "date": "2026-12-15T21:24:20+09:00",
+   "desc": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an a",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "date": "2026-12-15T21:00:00+09:00",
+   "desc": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "In 2026, AI entertainment was still too sloppy for its own good",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+   "date": "2026-12-15T21:00:00+09:00",
+   "desc": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. B",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "date": "2026-12-15T20:30:59+09:00",
+   "desc": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the tr",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "「DeepSeek-V4.1-Flash」新バージョン登場 Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+   "date": "2026-12-15T17:04:30+09:00",
+   "desc": "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+   "date": "2026-12-15T17:00:00+09:00",
+   "desc": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の“働きぶり”を監督する仕組みも開発。こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "date": "2026-12-15T15:00:00+09:00",
+   "desc": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き 「カメラワークやばい」「AIアニメもここまで来たか」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
+   "date": "2026-12-15T14:02:52+09:00",
+   "desc": "各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+   "date": "2026-12-15T13:43:58+09:00",
+   "desc": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "蓄積された2D図面をAIで3Dモデル化",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+   "date": "2026-12-15T13:00:00+09:00",
+   "desc": "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した。AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する。STEP形式に加え、各種パラメトリック3D CADのネイティブファイル形式でのデータ取得にも対応する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+   "date": "2026-12-15T12:45:00+09:00",
+   "desc": "テックタッチは、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した。APIがないWebシステムでも改修不要で入力から添付までを自動実行できる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "倒産は過去最多の水準 「街の不動産屋」をAIはどう変えるのか",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
+   "date": "2026-12-15T12:00:00+09:00",
+   "desc": "アナログな不動産業界にも、AI活用による生産性向上の波が来つつある。アナログだったからこそ、ハイテクの活用は業界の生産性を飛躍的に向上させる可能性もある。アナログな不動産業界のフシギとAIをテーマに、その可能性をひも解く。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Claudeで「自分用スマホウィジェット」すぐ作れる iPhone、Android対応",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
+   "date": "2026-12-15T11:42:40+09:00",
+   "desc": "Claudeを使えば、ユーザー個々のニーズに応じたウィジェットを素早く作成可能だ。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+   "date": "2026-12-15T10:35:41+09:00",
+   "desc": "Googleは既存のエージェント機能を再編し、GmailやGoogleカレンダーなど膨大なユーザーを抱える自社サービスとの連携を強みに対抗する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "date": "2026-12-15T09:46:47+09:00",
+   "desc": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "date": "2026-12-15T09:00:00+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+   "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+   "date": "2026-12-15T07:25:53+09:00",
+   "desc": "OpenAIは、ChatGPTの対話機能「Chat」と業務向け「Work」を統合すると発表した。タブの切り替えが不要になり、1つの会話内で質問から資料作成、ブラウザ操作まで完結できる。Plus、Pro、Businessではコーディングエージェント「Codex」と利用枠を共通化するが、利用枠を使い切っても「Instant",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+   "date": "2026-12-15T06:49:14+09:00",
+   "desc": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日からProやBusiness Premium向けに段階的に提供し、Windows版も",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "date": "2026-12-15T05:41:52+09:00",
+   "desc": "Perplexity's pivot to enterprise AI is working.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "date": "2026-12-15T05:00:00+09:00",
+   "desc": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday ",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "date": "2026-12-15T04:38:11+09:00",
+   "desc": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "date": "2026-12-15T04:32:28+09:00",
+   "desc": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "date": "2026-12-15T04:00:00+09:00",
+   "desc": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it wou",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "date": "2026-12-15T03:32:19+09:00",
+   "desc": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Apple is delaying Siri Recap and Live Rewind",
+   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "date": "2026-12-15T03:16:12+09:00",
+   "desc": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "date": "2026-12-15T03:00:00+09:00",
+   "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "date": "2026-12-15T03:00:00+09:00",
+   "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "date": "2026-12-15T02:37:01+09:00",
+   "desc": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI featu",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "date": "2026-12-15T02:00:00+09:00",
+   "desc": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "date": "2026-12-15T02:00:00+09:00",
+   "desc": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "date": "2026-12-15T02:00:00+09:00",
+   "desc": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. W",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "date": "2026-12-15T00:27:04+09:00",
+   "desc": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - po",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Stack Overflow’s boss insists it isn’t dying",
+   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+   "date": "2026-12-15T00:00:00+09:00",
+   "desc": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Sta",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "date": "2026-12-14T21:00:00+09:00",
+   "desc": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+   "date": "2026-12-14T17:30:00+09:00",
+   "desc": "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+   "date": "2026-12-14T14:20:00+09:00",
+   "desc": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AIが性能を確かめながらCADを修正",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+   "date": "2026-12-14T14:00:00+09:00",
+   "desc": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+   "date": "2026-12-14T13:56:28+09:00",
+   "desc": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+   "date": "2026-12-14T13:14:43+09:00",
+   "desc": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  }
+ ]
+}
