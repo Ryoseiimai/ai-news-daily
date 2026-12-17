@@ -1,0 +1,515 @@
+{
+ "day": "2026-12-17",
+ "summary": [
+  "MetaがMuse Video 2等を公開し、音声付き動画や長編制作に対応した。",
+  "Googleが話しながら聞き、見て反応する全二重AIのDuplex 1を発表した。",
+  "Googleが未知の脆弱性を発見するサイバー防御特化AIモデルを発表した。"
+ ],
+ "errors": [],
+ "articles": [
+  {
+   "title": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+   "date": "2026-12-17T10:26:43+09:00",
+   "desc": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+   "date": "2026-12-17T10:20:39+09:00",
+   "desc": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "date": "2026-12-17T10:09:22+09:00",
+   "desc": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "date": "2026-12-17T09:21:58+09:00",
+   "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce comp",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+   "date": "2026-12-17T09:05:30+09:00",
+   "desc": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+   "date": "2026-12-17T08:00:00+09:00",
+   "desc": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネタイゼーション事業本部長の山下進一氏に、「Sentinel Envelope P",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+   "date": "2026-12-17T08:00:00+09:00",
+   "desc": "スパコンでも難しい“目先”の気象予測。その壁に、AIで突破口が開きつつある。物理モデルが使えない領域で、AIはなぜ降雨を予測できるのか。実現には何が難しく、どんな工夫をしたのか。開発を担当した同社予報センターの藤野純平氏に聞いた。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
+   "date": "2026-12-17T07:45:00+09:00",
+   "desc": "テックタッチが「AI疲れ」に関する調査結果を発表した。業務で生成AIを日常的に利用する大手企業の従業員の約7割が業務時間の短縮を感じる一方、約4割が負担が増加したと回答した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "date": "2026-12-17T07:01:11+09:00",
+   "desc": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, t",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "なぜ、三井不動産は「半導体開発」施設を開くのか 都内の新プロジェクト、その狙いは？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html",
+   "date": "2026-12-17T07:00:00+09:00",
+   "desc": "三井不動産と東北大学が、東京都内に半導体の開発施設を開く。半導体関連機器を40台以上設置し、クリーンルームなども備える。都内に拠点を構える狙いとは。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+   "date": "2026-12-17T07:00:00+09:00",
+   "desc": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+   "date": "2026-12-17T06:44:56+09:00",
+   "desc": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "date": "2026-12-17T05:48:54+09:00",
+   "desc": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rathe",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "date": "2026-12-17T05:40:00+09:00",
+   "desc": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "date": "2026-12-17T05:38:07+09:00",
+   "desc": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "date": "2026-12-17T04:13:34+09:00",
+   "desc": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "date": "2026-12-17T03:30:00+09:00",
+   "desc": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says yo",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "date": "2026-12-17T03:20:59+09:00",
+   "desc": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "date": "2026-12-17T03:00:00+09:00",
+   "desc": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "date": "2026-12-17T02:39:53+09:00",
+   "desc": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "date": "2026-12-17T01:33:19+09:00",
+   "desc": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-17T01:00:00+09:00",
+   "desc": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "date": "2026-12-17T00:54:58+09:00",
+   "desc": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "date": "2026-12-17T00:45:27+09:00",
+   "desc": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "date": "2026-12-17T00:34:04+09:00",
+   "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "date": "2026-12-16T23:00:00+09:00",
+   "desc": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the aut",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "date": "2026-12-16T22:13:06+09:00",
+   "desc": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "date": "2026-12-16T22:00:00+09:00",
+   "desc": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "date": "2026-12-16T21:20:44+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "date": "2026-12-16T21:00:00+09:00",
+   "desc": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+   "date": "2026-12-16T16:00:00+09:00",
+   "desc": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "date": "2026-12-16T12:42:00+09:00",
+   "desc": "The Muse app will be available only on iOS in India at launch.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+   "date": "2026-12-16T12:29:50+09:00",
+   "desc": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+   "date": "2026-12-16T12:00:00+09:00",
+   "desc": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+   "date": "2026-12-16T11:22:44+09:00",
+   "desc": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+   "date": "2026-12-16T10:39:36+09:00",
+   "desc": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキストのモデル学習を認める複数年契約という。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+   "date": "2026-12-16T09:53:02+09:00",
+   "desc": "Googleは、判断特化型AIモデル「Gemini Decision 2」を発表した。テキストや画像、動画などに対応し、料金は入力100万トークン当たり0.1ドルに据え置いたまま精度を高め、処理時間も約4割短縮した。Artificial Analysisの指標で首位に並び、Google AI StudioやAPIで提供",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "date": "2026-12-16T09:00:00+09:00",
+   "desc": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innov",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "date": "2026-12-16T09:00:00+09:00",
+   "desc": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "date": "2026-12-16T09:00:00+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "date": "2026-12-16T08:48:41+09:00",
+   "desc": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "date": "2026-12-16T08:35:00+09:00",
+   "desc": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+   "date": "2026-12-16T08:22:48+09:00",
+   "desc": "Googleは、音楽生成AI「Lyria 4」を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え、歌詞や楽器など一部だけの修正や日本語を含む歌詞翻訳にも対応する。Google Flow MusicやGemini APIなどで提供し、GeminiアプリやYouTubeにも順次導入する計画だ。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "アクセンチュアが指摘する「既存業務のAI化」の限界 業務をどう“作り直す”？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
+   "date": "2026-12-16T08:00:00+09:00",
+   "desc": "AIを導入しても、業務の進め方が以前のままでは成果は出ない。アクセンチュアが説く「業務そのものの創り直し」とは何か。AI活用の“先”で企業が向き合う課題に迫る。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "なぜAIは「数学問題の証明」ができても生成コードが“使えない”のか？ AI活用を阻む2つのボトルネック",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news042.html",
+   "date": "2026-12-16T08:00:00+09:00",
+   "desc": "IDCは、AIによる数学の未解決問題解明を踏まえ、企業のAI戦略における「検証」の重要性を説くブログを公開した。生成コードの無修正採用が2.6％にとどまる現状から、企業が今取るべき5つの対策を提言している。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+   "date": "2026-12-16T07:37:30+09:00",
+   "desc": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "NECの「AI社員」、4カ月で約200体に AI自律型組織をどう統制している？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
+   "date": "2026-12-16T07:00:00+09:00",
+   "desc": "NECは、社内で約200体に増えた「AI社員」を人が統制するセンターの運用を始めた。週次レポートの作成を約40時間から0.5時間に短縮するなどの成果が出る一方、人間が1体ずつ確認し続けることは難しくなったという。AIエージェントの権限や品質、コストを誰がどう管理するのか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Gemini’s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "date": "2026-12-16T06:45:14+09:00",
+   "desc": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "date": "2026-12-16T06:34:10+09:00",
+   "desc": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision ",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "date": "2026-12-16T06:09:49+09:00",
+   "desc": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "date": "2026-12-16T05:49:47+09:00",
+   "desc": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "date": "2026-12-16T05:28:45+09:00",
+   "desc": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "date": "2026-12-16T04:48:51+09:00",
+   "desc": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "date": "2026-12-16T04:00:00+09:00",
+   "desc": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety r",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "date": "2026-12-16T03:00:53+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-16T03:00:00+09:00",
+   "desc": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previous",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "date": "2026-12-16T03:00:00+09:00",
+   "desc": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "date": "2026-12-16T03:00:00+09:00",
+   "desc": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "date": "2026-12-16T02:30:00+09:00",
+   "desc": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "date": "2026-12-16T00:47:52+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "date": "2026-12-16T00:13:08+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "date": "2026-12-16T00:11:14+09:00",
+   "desc": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-16T00:00:00+09:00",
+   "desc": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "source": "Google AI",
+   "lang": "en"
+  }
+ ]
+}
