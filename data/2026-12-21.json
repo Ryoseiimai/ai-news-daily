@@ -1,0 +1,165 @@
+{
+ "day": "2026-12-21",
+ "summary": [
+  "OpenAIが、数学の難問である「ミレニアム懸賞問題」を新たに解決したと主張した。",
+  "Google DeepMindの安全性研究責任者が退社し、AI版チェルノブイリを警告。",
+  "AnthropicがClaudeでのLLM研究制限へ。安全対策巡り競争阻害の批判も。"
+ ],
+ "errors": [],
+ "articles": [
+  {
+   "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+   "date": "2026-12-21T08:29:15+09:00",
+   "desc": "Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した。300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得。4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+   "date": "2026-12-21T08:00:00+09:00",
+   "desc": "AIツールを導入したのに現場が変わらない企業と、成果を出した企業は何が違うのか。30分かかっていた手続き業務を2分に縮めた企業の事例を基に、PoC（実証実験）を越えるための業務プロセスの見直し方と、人とAIの役割分担の決め方を解説する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+   "date": "2026-12-21T08:00:00+09:00",
+   "desc": "2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+   "date": "2026-12-21T07:25:27+09:00",
+   "desc": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性があ",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+   "date": "2026-12-21T07:00:00+09:00",
+   "desc": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11?17日のニュースをピックアップ。重要度順に要点を整理する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "『Dune』監督、「映画にAIは一切使っていない」と明かす",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "date": "2026-12-21T06:48:42+09:00",
+   "desc": "「人間の創造性を代替するものなら問題だ」と語った。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "‘Dune’ director says ‘there’s no AI in the film’"
+  },
+  {
+   "title": "米上院、新たな半導体輸出規制法案を可決",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "date": "2026-12-21T06:05:06+09:00",
+   "desc": "下院は早ければ月曜日にも同法案の審議に入る可能性がある。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "US Senate passes new chip export controls"
+  },
+  {
+   "title": "Timothée Chalamet、SNLのエンディングでAI規制を訴える",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "date": "2026-12-21T02:26:34+09:00",
+   "desc": "Timothée Chalametは4度目のSNL出演の最後に、放送禁止用語を交えつつAI業界へ規制を呼びかけた。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+  },
+  {
+   "title": "a16zのMartin Casado、AI投資で成功し独自の「Westworld」を構築中",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "date": "2026-12-21T01:10:00+09:00",
+   "desc": "Martin CasadoはAIに熱中し、Westworldに着想を得た世界を構築。自宅をGrokbotに委ねている。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
+  },
+  {
+   "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+   "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+   "date": "2026-12-21T00:34:00+09:00",
+   "desc": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
+   "source": "Publickey",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI、数学の難問「ミレニアム懸賞問題」を新たに解決と主張",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "date": "2026-12-20T20:59:15+09:00",
+   "desc": "OpenAIは、世界最高峰の数学者たちが何十年も解けなかった数学屈指の難問を解決したと主張している。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+  },
+  {
+   "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+   "date": "2026-12-20T08:17:45+09:00",
+   "desc": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+   "date": "2026-12-20T07:32:15+09:00",
+   "desc": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "FAA内部告発者、AI導入により航空管制官が「混乱と不満」に直面と証言",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "date": "2026-12-20T05:43:28+09:00",
+   "desc": "FAAの航空管制官は、SMARTシステムと呼ばれるAIツールの拙速な導入により同僚らが混乱と不満を抱えていると語った。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+  },
+  {
+   "title": "AnthropicのAI研究制限、目的は安全性か競合の「足止め」か",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "date": "2026-12-20T05:05:57+09:00",
+   "desc": "Anthropicは「この手法が不興を買うことは予想している」と述べた。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+  },
+  {
+   "title": "AIが進化し、反発も激しさを増した1年",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "date": "2026-12-20T00:00:00+09:00",
+   "desc": "VergeのシニアAI記者Hayden Fieldが年末特集に登場し、AIやその取材に関する疑問を掘り下げる。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "The year AI got better, and the backlash got worse"
+  },
+  {
+   "title": "AIに『GTA VI』を作れるはずがない",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "date": "2026-12-19T23:00:00+09:00",
+   "desc": "今年最大のカルチャー作品Grand Theft Auto VIは、人間によって作られた点こそが極めて重要だ。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "Of course AI can’t make GTA VI"
+  },
+  {
+   "title": "2026年のお気に入り「Installer」特集",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "date": "2026-12-19T22:00:00+09:00",
+   "desc": "世界中の注目プロダクトを紹介する連載「Installer No. 156」へようこそ。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "Our favorite Installer things of 2026"
+  }
+ ]
+}
