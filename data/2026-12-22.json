@@ -1,0 +1,423 @@
+{
+ "day": "2026-12-22",
+ "summary": null,
+ "errors": [],
+ "articles": [
+  {
+   "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+   "date": "2026-12-22T11:14:07+09:00",
+   "desc": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+   "date": "2026-12-22T10:38:41+09:00",
+   "desc": "最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サービスの操作まで実行できるといいます。機能や仕組みを見ながら、企業での活用方法を考えてみます。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+   "date": "2026-12-22T10:31:26+09:00",
+   "desc": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+   "date": "2026-12-22T09:30:17+09:00",
+   "desc": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Googleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
+   "date": "2026-12-22T09:05:35+09:00",
+   "desc": "Googleが、AIエージェントツール「Google Antigravity」のAndroid／iOS向けアプリを公開。クラウド環境でエージェントにタスクを任せる機能と、ローカルマシンをスマートフォンから遠隔操作する機能を利用できる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+   "date": "2026-12-22T08:50:14+09:00",
+   "desc": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供し、GitHub Copilotでも一部法人向けに非公開プレビューを開始。AMDやShopify、マツダなどの",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+   "date": "2026-12-22T08:48:55+09:00",
+   "desc": "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AI文字起こし「Notta」2日ぶり復旧 攻撃検知で一時停止 顧客データへの影響は「調査中」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/",
+   "date": "2026-12-22T08:47:14+09:00",
+   "desc": "「外部からの攻撃を検知した」として20日から停止していたAI文字起こしサービス「Notta」が、22日午前5時24分に復旧し、通常通り利用できるようになった",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "行政業務を「Claude」でどこまでこなせるか？ 全国12自治体が試した9つの業務",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
+   "date": "2026-12-22T08:30:00+09:00",
+   "desc": "アンドドットは2026年12月8日、全国12自治体が参加したClaudeの業務活用実証事業の成果を公表した。議会記録の全件取得や議事録アプリの試作など、9事例が報告された。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "date": "2026-12-22T08:05:26+09:00",
+   "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "「使い捨てアプリ」の時代が来る？ Microsoft「Copilot Code」から読み解く転換点",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/",
+   "date": "2026-12-22T08:00:00+09:00",
+   "desc": "米Gartnerが注目する「使い捨てアプリ」とは何か。米Microsoftが発表したアプリ開発機能「Copilot Code」を入口に、背景や企業に求められる対応を解説する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+   "date": "2026-12-22T07:16:42+09:00",
+   "desc": "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。「Claude 3D Builds」β版や改定版「Constitution」も発表し、年末年始は有料プランの利用枠を実質2倍にする。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "振込手数料95円でも「消耗戦になる」 三菱UFJが最後発で挑む、3メガ法人口座の争奪戦",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/22/news023.html",
+   "date": "2026-12-22T07:00:00+09:00",
+   "desc": "三菱UFJ銀行が中小企業向けデジタル金融サービス「BizMO」を始める。なぜ今、3メガバンクはそろって中小企業の獲得に力を入れるのか。各行のサービスを比較しながら、その背景にある銀行のビジネスの変化を探る。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "ClaudeからBoxを直接操作可能に アクセス権限・ガバナンスはどうなる？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218/",
+   "date": "2026-12-22T07:00:00+09:00",
+   "desc": "BoxとAnthropicが提携を拡大して「Claude向けBoxプラグイン」を強化した。ClaudeからBoxのファイルを直接操作して業務を完結させられる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "あのRIZAPでもセキュリティにコミットできず……AIへの個人情報誤入力事件の後日談",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004248/",
+   "date": "2026-12-22T07:00:00+09:00",
+   "desc": "個人利用の生成AIへの顧客データの誤入力が発生したその日、RIZAPの社内では何が起きていたのか。同社の再発防止の取り組みを取材した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "date": "2026-12-22T06:55:48+09:00",
+   "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-22T06:35:40+09:00",
+   "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "date": "2026-12-22T05:14:47+09:00",
+   "desc": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "来年もソフトウェア開発を続けますか？ AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
+   "date": "2026-12-22T05:00:00+09:00",
+   "desc": "2026年12月、開発者が自身の進路や仕事の疲れについてつづった文章が、国内外で相次いで注目を集めた。職を離れる人、残って役割を変える人、開発を続けながらも疲れを感じている人。こうした3つのパターンと、それぞれに寄せられた数百件の反応を整理し、来年に向けて自分に問い掛けておきたいことをまとめる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
+   "date": "2026-12-22T05:00:00+09:00",
+   "desc": "AI技術が普及する現代、AIの出力を“うのみ”にせず適切に使いこなすためには何が必要でしょうか。第1回となる本稿では、「予測（相関）」と「原因（因果）」という2つの視点からAIの仕組みと限界を整理し、AIと向き合うための「数学の地図」の全体像を解説します。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "date": "2026-12-22T04:30:00+09:00",
+   "desc": "Pricing will remain the same for both models.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "date": "2026-12-22T04:00:00+09:00",
+   "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professio",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "date": "2026-12-22T03:13:37+09:00",
+   "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "2026-12-22T03:12:39+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "date": "2026-12-22T03:05:35+09:00",
+   "desc": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "date": "2026-12-22T02:42:29+09:00",
+   "desc": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "date": "2026-12-22T02:08:49+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "date": "2026-12-22T02:00:00+09:00",
+   "desc": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "date": "2026-12-22T01:42:11+09:00",
+   "desc": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness ",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "date": "2026-12-22T01:00:00+09:00",
+   "desc": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+   "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+   "date": "2026-12-22T00:05:17+09:00",
+   "desc": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...",
+   "source": "Publickey",
+   "lang": "ja"
+  },
+  {
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "date": "2026-12-22T00:00:00+09:00",
+   "desc": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "date": "2026-12-21T23:52:36+09:00",
+   "desc": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-21T23:34:10+09:00",
+   "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "date": "2026-12-21T23:00:00+09:00",
+   "desc": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve pr",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "date": "2026-12-21T23:00:00+09:00",
+   "desc": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first thir",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "date": "2026-12-21T21:00:00+09:00",
+   "desc": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence 商用利用も可",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
+   "date": "2026-12-21T19:59:24+09:00",
+   "desc": "AI開発企業のThird Intelligenceは、AIモデル「edama-petit-0.1」を公開した。「国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能」としている。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "レオパレス21など不動産32社のAI活用事例集 「使ったツール」「効果の測定条件」も分かる",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
+   "date": "2026-12-21T17:30:00+09:00",
+   "desc": "くるみバディは、不動産仲介・賃貸管理会社の国内外32社によるAI導入事例をまとめた資料の無料提供を始めた。利用ツールや効果の測定条件、AIと担当者の役割分担まで分かるという。その中身とは。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "date": "2026-12-21T15:00:00+09:00",
+   "desc": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はどう変わる？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html",
+   "date": "2026-12-21T14:50:00+09:00",
+   "desc": "AIエージェントはベンダーにとって新規顧客の獲得につながるのか。筆者のこの問いに、日本IBMの村田将輝社長は「新規」の捉え方そのものが変わると答えた。AI活用でITコストのかけ方がどう変わり、ユーザー企業とベンダーの関係にどう響くのかを探る。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "date": "2026-12-21T14:44:00+09:00",
+   "desc": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "AIの“PoC止まり”を招く「回答根拠が分からない」「導入効果が読めない」を解消するサービス",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news025.html",
+   "date": "2026-12-21T13:00:00+09:00",
+   "desc": "AIの活用をPoCで終わらせず、本番業務に広げたい――。その実現を支援する仕組みとして、SCSKが提供するのが「NebulaShift AI-Ready データ基盤」のAWS版だ。どのような仕組みでAIの業務活用を支えるのか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "date": "2026-12-21T11:03:04+09:00",
+   "desc": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "date": "2026-12-21T10:00:00+09:00",
+   "desc": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21T09:00:00+09:00",
+   "desc": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21T09:00:00+09:00",
+   "desc": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "date": "2026-12-21T06:48:42+09:00",
+   "desc": "\"If it replaces human creativity, then there's a problem.\"",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "date": "2026-12-21T06:05:06+09:00",
+   "desc": "The House could take up the bill on Monday.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "date": "2026-12-21T02:26:34+09:00",
+   "desc": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "date": "2026-12-21T01:10:00+09:00",
+   "desc": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it bui",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "「State of JavaScript 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+   "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+   "date": "2026-12-21T00:34:00+09:00",
+   "desc": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
+   "source": "Publickey",
+   "lang": "ja"
+  }
+ ]
+}
