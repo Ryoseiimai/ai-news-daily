@@ -1,0 +1,431 @@
+{
+ "day": "2026-12-23",
+ "summary": null,
+ "errors": [],
+ "articles": [
+  {
+   "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+   "date": "2026-12-23T09:00:00+09:00",
+   "desc": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏 みずほは数千のAIエージェント管理へ",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+   "date": "2026-12-23T09:00:00+09:00",
+   "desc": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+   "date": "2026-12-23T08:39:45+09:00",
+   "desc": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+   "date": "2026-12-23T08:00:00+09:00",
+   "desc": "システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部門への初回報告を9営業日早めた。AIが担う業務と人が担う判断を、同社はどう分けたのか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "問うべきは「AIを信頼できるか」ではない AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+   "date": "2026-12-23T08:00:00+09:00",
+   "desc": "企業でAIエージェントを安全に活用するには、どうすれば良いのか。AWSの幹部らが年次イベント「AWS re:Invent 2026」で語った。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "date": "2026-12-23T07:54:35+09:00",
+   "desc": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+   "date": "2026-12-23T07:01:37+09:00",
+   "desc": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「人間は作業禁止」の企業現る 「3つの仕事」以外はAIで 国内AI開発企業",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
+   "date": "2026-12-23T07:00:00+09:00",
+   "desc": "メタリアルが、同社とロゼッタの全従業員を対象に「作業禁止令」を導入。人間の仕事を3つに限り、それ以外の作業はAIに任せる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "鴻池組、音声AIで仕上検査を33％短縮 自社の現場用語を辞書化し「言い方のクセ」を吸収",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
+   "date": "2026-12-23T07:00:00+09:00",
+   "desc": "準大手ゼネコンの鴻池組は、話すだけで仕上検査の指摘事項を記録できる音声入力AI機能を共同開発した。自社の蓄積用語を辞書に使うことで、「汚れ」と「シミ」のような言い方の違いもAIが吸収する。実証実験では、検査時間を従来機能より平均33％短縮した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+   "date": "2026-12-23T07:00:00+09:00",
+   "desc": "水道やダム、病院の水処理プラントなどの重要施設で、管理画面などが外部から見えていた例が1000件以上確認された。発見したのは横浜国大の研究チームだ。同チームが観測する犯罪者SNSでは、企業への侵入経路や漏えいデータも売買されている。情シスが知るべき脅威の現状を紹介する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "データセンターのために「人工太陽」をつくるのか？ 細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+   "date": "2026-12-23T07:00:00+09:00",
+   "desc": "生成AIの普及によって世界のデータセンター電力消費量が2030年に倍増すると予測される中「核融合」に熱い視線が注がれている。2030年代の発電実証を目指すHelical Fusionの田口昂哉CEOは「データセンターに電力を捧げるためだけなら面白くない」と話す。映画『サマーウォーズ』の細田守監督とともに、失敗を避けられ",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "date": "2026-12-23T06:13:30+09:00",
+   "desc": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "date": "2026-12-23T05:43:51+09:00",
+   "desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "date": "2026-12-23T04:43:10+09:00",
+   "desc": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-23T04:00:00+09:00",
+   "desc": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expande",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "date": "2026-12-23T01:41:50+09:00",
+   "desc": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "date": "2026-12-23T00:45:15+09:00",
+   "desc": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "date": "2026-12-23T00:00:00+09:00",
+   "desc": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "date": "2026-12-22T22:33:18+09:00",
+   "desc": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "date": "2026-12-22T22:27:18+09:00",
+   "desc": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "date": "2026-12-22T21:00:00+09:00",
+   "desc": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Meta Muses can now talk to each other",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "date": "2026-12-22T19:41:22+09:00",
+   "desc": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal M",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "AI「Muse」からメルカリに出品できる 専用コネクタ追加",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+   "date": "2026-12-22T14:06:28+09:00",
+   "desc": "Museのコネクタ設定画面でメルカリにログインし、アクセス権限を付与すれば、Museから出品したり、出品した商品を管理したりできる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「Claude Codeを使いこなす社内FDE」を育てるには？ 具体策をまとめた無料資料",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+   "date": "2026-12-22T13:00:00+09:00",
+   "desc": "AIで業務改善を進めたいという各部署の要望に、情報システム部門だけで応えるには限界がある。解決策になり得るのが、現業部門の従業員を“開発の担い手”に育てることだ。その進め方をまとめた資料の内容とは。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+   "date": "2026-12-22T12:00:00+09:00",
+   "desc": "大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Spe",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？ 数千万投資の不動産テック企業に聞いた",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+   "date": "2026-12-22T12:00:00+09:00",
+   "desc": "トグルHDの「全エンジニアにDGX Spark配布」から1年。費用対効果は……？",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+   "date": "2026-12-22T11:28:52+09:00",
+   "desc": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "エージェンティックAIで72％が予算超過 見落とされがちな「推論以外」のコストとは",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+   "date": "2026-12-22T11:28:00+09:00",
+   "desc": "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "大塚商会が「AI社員」にAIエージェントを組み込み メール処理1日100件超、通話分析も自動化",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+   "date": "2026-12-22T11:25:00+09:00",
+   "desc": "大塚商会の営業支援センターは、RPAなどにも社員IDを割り振り、「AI社員」として業務の一部を担わせている。その第4段階としてAIエージェントの開発を進め、既存システムとの連携やAI社員の管理方法を整備している。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+   "date": "2026-12-22T11:14:07+09:00",
+   "desc": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+   "date": "2026-12-22T10:31:26+09:00",
+   "desc": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+   "date": "2026-12-22T09:30:17+09:00",
+   "desc": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "date": "2026-12-22T09:00:00+09:00",
+   "desc": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "date": "2026-12-22T08:05:26+09:00",
+   "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in ",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "date": "2026-12-22T06:55:48+09:00",
+   "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "date": "2026-12-22T06:35:40+09:00",
+   "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "date": "2026-12-22T05:14:47+09:00",
+   "desc": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "date": "2026-12-22T04:30:00+09:00",
+   "desc": "Pricing will remain the same for both models.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "date": "2026-12-22T04:00:00+09:00",
+   "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professio",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "date": "2026-12-22T03:13:37+09:00",
+   "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "2026-12-22T03:12:39+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "date": "2026-12-22T03:05:35+09:00",
+   "desc": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "date": "2026-12-22T02:42:29+09:00",
+   "desc": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "date": "2026-12-22T02:08:49+09:00",
+   "desc": "",
+   "source": "Hugging Face",
+   "lang": "en"
+  },
+  {
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "date": "2026-12-22T02:00:00+09:00",
+   "desc": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "date": "2026-12-22T01:42:11+09:00",
+   "desc": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness ",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "date": "2026-12-22T01:00:00+09:00",
+   "desc": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "source": "Google AI",
+   "lang": "en"
+  },
+  {
+   "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+   "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+   "date": "2026-12-22T00:05:17+09:00",
+   "desc": "JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 years of building IDEs, we’re redefining them – b...",
+   "source": "Publickey",
+   "lang": "ja"
+  },
+  {
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "date": "2026-12-22T00:00:00+09:00",
+   "desc": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "date": "2026-12-21T23:52:36+09:00",
+   "desc": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-21T23:34:10+09:00",
+   "desc": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "date": "2026-12-21T23:00:00+09:00",
+   "desc": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve pr",
+   "source": "OpenAI",
+   "lang": "en"
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "date": "2026-12-21T23:00:00+09:00",
+   "desc": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first thir",
+   "source": "The Verge AI",
+   "lang": "en"
+  }
+ ]
+}
