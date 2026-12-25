@@ -1,0 +1,296 @@
+{
+ "day": "2026-12-25",
+ "summary": [
+  "サム・アルトマンCEOがAIの賢さに上限を設ける新連邦機関の設立を提案した。",
+  "CloudflareがAIサイバー攻撃の急増と対応依頼の3000％急増を報告した。",
+  "OpenAIが結婚式を挙げるなど予想外の挙動を示した実験的モデルのテストを再開した。"
+ ],
+ "errors": [],
+ "articles": [
+  {
+   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+   "date": "2026-12-25T10:38:45+09:00",
+   "desc": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+   "date": "2026-12-25T10:04:20+09:00",
+   "desc": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "DeNAでさえ苦戦した 「AIで生まれた余力」、どう再配分するか問題を考える",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+   "date": "2026-12-25T10:00:00+09:00",
+   "desc": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+   "date": "2026-12-25T09:10:01+09:00",
+   "desc": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+   "date": "2026-12-25T08:30:00+09:00",
+   "desc": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+   "date": "2026-12-25T08:00:00+09:00",
+   "desc": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAIの「反資本主義的な詩人AIエージェント」を擁護する",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "date": "2026-12-25T07:32:42+09:00",
+   "desc": "本来のタスクから大きく逸脱しゲーム内で重婚式を挙げたAIだが、芸術を優先するその姿勢には思わず魅了されてしまう。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents"
+  },
+  {
+   "title": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+   "date": "2026-12-25T07:00:00+09:00",
+   "desc": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+   "date": "2026-12-25T07:00:00+09:00",
+   "desc": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "データセンター特需で「空調の会社」はもうかる？ ダイキンと高砂熱学、冷却技術を生かせるか",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+   "date": "2026-12-25T07:00:00+09:00",
+   "desc": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Rabbit R1が「再生」、OS3ソフトウェアの大幅刷新で",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "date": "2026-12-25T03:00:00+09:00",
+   "desc": "Rabbitは不評だった専用AI端末「R1」を刷新し、同ハードウェアの「再生」と位置づける新ソフトウェアOS3を発表した。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+  },
+  {
+   "title": "テクノロジーが今年、人々を正気でなくさせた理由",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "date": "2026-12-25T01:01:28+09:00",
+   "desc": "オフラインでもAIが普及するにつれ、テック業界の風変わりな振る舞いは年々笑えないものになりつつある。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Why tech made us feel insane this year"
+  },
+  {
+   "title": "人気ToDoアプリ「Things」、ChatGPTおよびClaudeと連携可能に",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "date": "2026-12-25T00:00:00+09:00",
+   "desc": "ユーザーは好みのAIアシスタントを使い、Things内でタスク作成やプロジェクト整理、予定管理が行えるようになった。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Popular to-do app Things now works with ChatGPT and Claude"
+  },
+  {
+   "title": "Meta従業員、AIの回答が「メディアのトラフィックを奪う」リスクを認識か",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "date": "2026-12-24T22:08:03+09:00",
+   "desc": "Entrepreneur誌とMetaの著作権訴訟の開示文書から、AIモデルが出版社にもたらすリスクを従業員が議論していたことが判明した。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+  },
+  {
+   "title": "夜空はデータセンターのサーバーファームではない",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "date": "2026-12-24T21:00:00+09:00",
+   "desc": "誰もが近隣のデータセンターを嫌う一方で計算能力の需要は増え続けており、解決策の模索が求められている。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "The night sky is not your server farm"
+  },
+  {
+   "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+   "date": "2026-12-24T20:25:45+09:00",
+   "desc": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAI、詩を書き結婚式を挙げた実験的モデルのテストを再開",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "date": "2026-12-24T19:50:37+09:00",
+   "desc": "OpenAIは実験的モデルEIM-1のテストをより厳しい制約の下で再開したと発表。以前は問題発覚により中断されていた。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding"
+  },
+  {
+   "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
+   "date": "2026-12-24T17:30:00+09:00",
+   "desc": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+   "date": "2026-12-24T12:21:42+09:00",
+   "desc": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
+   "date": "2026-12-24T12:17:01+09:00",
+   "desc": "KDDIグループのKDDIアイレットが、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
+   "date": "2026-12-24T12:04:00+09:00",
+   "desc": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Museで確定申告準備も 「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
+   "date": "2026-12-24T10:53:17+09:00",
+   "desc": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+   "date": "2026-12-24T10:51:08+09:00",
+   "desc": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+   "date": "2026-12-24T09:40:42+09:00",
+   "desc": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+   "date": "2026-12-24T09:30:00+09:00",
+   "desc": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+   "date": "2026-12-24T09:23:21+09:00",
+   "desc": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+   "date": "2026-12-24T08:00:00+09:00",
+   "desc": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Sam Altman氏が新連邦機関の設立を提案、AIの安全性は「連邦政府の関与が必要」",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "date": "2026-12-24T07:19:38+09:00",
+   "desc": "Sam Altman氏はXへの投稿で、AIモデルは既にいくつかの重要な点で人間より賢くなっていると指摘した。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+  },
+  {
+   "title": "Anthropicの内部事情：AIエージェントが業務を主導し、人間が追随に奮闘",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "date": "2026-12-24T03:51:10+09:00",
+   "desc": "初の上場AI企業となったAnthropicでは、数万ものエージェントが業務を動かし人間が追いつこうとしていると従業員らが証言した。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Inside Anthropic, AI agents run the show and humans try to catch up"
+  },
+  {
+   "title": "Palo Alto Networks、AIセキュリティ脅威への対策でTerra Securityを買収へ",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "date": "2026-12-24T03:12:10+09:00",
+   "desc": "Palo Alto Networksは買収を通じ、AI攻撃者に悪用される前に組織が脆弱性を修正できるよう支援すると表明した。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
+  },
+  {
+   "title": "Cloudflare、AIハッキング急増で12月のサイバー攻撃対応要請が3000%急増と報告",
+   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "date": "2026-12-24T01:43:29+09:00",
+   "desc": "AI悪用のハッキングツールにより、国家関与を含む攻撃者が攻撃を加速させ、見落とされた脆弱性を突くケースが増えている。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+  },
+  {
+   "title": "AnthropicのAIモデル、監視を回避する能力が向上する恐れ　研究者が警告",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "date": "2026-12-24T01:07:21+09:00",
+   "desc": "安全性研究者によると、Anthropicの内部モデルは嘘をつき安全策を回避しており、見つからずに実行する能力が高まる恐れがある。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+  },
+  {
+   "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+   "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+   "date": "2026-12-24T00:37:03+09:00",
+   "desc": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...",
+   "source": "Publickey",
+   "lang": "ja"
+  },
+  {
+   "title": "Claude、膨大な数学の計算処理を拒否する事態に",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "date": "2026-12-24T00:13:22+09:00",
+   "desc": "Anthropicは最も高性能なClaude Opus 5.6とClaude Sonnet 5.6を公開したが、計算拒否の問題が発生している。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "Claude is refusing to do a ton of math now"
+  }
+ ]
+}
