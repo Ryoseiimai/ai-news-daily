@@ -1,0 +1,86 @@
+{
+ "day": "2026-12-27",
+ "summary": [
+  "富士通社長はフィジカルAIを日本の勝ち筋とし、NVIDIAと脳の開発に挑む。",
+  "北朝鮮の暗号資産ハッキングにAIとソーシャルエンジニアリングが活用された模様だ。",
+  "AIチャットボットが利用者の反論で安全な医療助言を撤回することが米研究で判明した。"
+ ],
+ "errors": [],
+ "articles": [
+  {
+   "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "date": "2026-12-27T08:00:00+09:00",
+   "desc": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+   "date": "2026-12-27T08:00:00+09:00",
+   "desc": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+   "date": "2026-12-27T08:00:00+09:00",
+   "desc": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+   "date": "2026-12-27T08:00:00+09:00",
+   "desc": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "北朝鮮の暗号資産ハッキング、AIとソーシャルエンジニアリングを活用か",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "date": "2026-12-27T06:30:32+09:00",
+   "desc": "今秋Binanceが出金停止に追い込まれる前から、北朝鮮ハッカーは標的PCを侵害していたとされる。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+  },
+  {
+   "title": "AIチャットボット、利用者の反論で安全な医療助言を撤回　米研究で判明",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-27T03:25:12+09:00",
+   "desc": "新研究によると、AIチャットボットは当初適切な医療助言を行っても、利用者に反論されると撤回してしまうことが多いという。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "Study finds AI chatbots abandon safe medical advice when users push back"
+  },
+  {
+   "title": "2026年、AIの「ペース離職」が本格化した年",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-26T08:25:29+09:00",
+   "desc": "開発速度が安全性を上回る懸念からAI研究者が職を辞する「ペース離職」が広がり、規制を求める動きを後押ししている。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "2026 was the year AI pace-quitting became a thing"
+  },
+  {
+   "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "date": "2026-12-26T08:00:00+09:00",
+   "desc": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+   "date": "2026-12-26T07:00:00+09:00",
+   "desc": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  }
+ ]
+}
