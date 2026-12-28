@@ -1,0 +1,191 @@
+{
+ "day": "2026-12-28",
+ "summary": null,
+ "errors": [],
+ "articles": [
+  {
+   "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+   "date": "2026-12-28T08:00:00+09:00",
+   "desc": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+   "date": "2026-12-28T08:00:00+09:00",
+   "desc": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+   "date": "2026-12-28T08:00:00+09:00",
+   "desc": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+   "date": "2026-12-28T08:00:00+09:00",
+   "desc": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+   "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+   "date": "2026-12-28T07:58:56+09:00",
+   "desc": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "date": "2026-12-28T07:15:00+09:00",
+   "desc": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World ",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+   "date": "2026-12-28T07:00:00+09:00",
+   "desc": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+   "date": "2026-12-28T07:00:00+09:00",
+   "desc": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+   "date": "2026-12-28T07:00:00+09:00",
+   "desc": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "電通、2万2600人の問い合わせ先をTeamsに集約 「窓口一本化」だけではない運用とは",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
+   "date": "2026-12-28T07:00:00+09:00",
+   "desc": "社内問い合わせの窓口が部門ごとに分かれていると、従業員は相談先を探すだけでも手間がかかる。電通グループは約2万2600人の問い合わせ先をMicrosoft Teamsに集約した。いわゆる“窓口一元化”とは何が違うのか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "管理工数75％減 九州電力、Microsoft 365の“管理疲れ”にどう対処？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
+   "date": "2026-12-28T07:00:00+09:00",
+   "desc": "Microsoft 365の利用拡大に伴い、TeamsやSharePointの申請、承認、アクセス権管理に追われるIT管理者。九州電力もExcelによる台帳管理や手作業に課題を抱えていた。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+   "date": "2026-12-28T07:00:00+09:00",
+   "desc": "AMDの元幹部が立ち上げたAI新興企業が、日本が主権を持つ「ソブリンAI」に挑んでいる。創業者のデビット・ベネットCEOは「日本にはAIのヒーローが必要だ」と語る。同社の戦略を取材した。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+   "date": "2026-12-28T07:00:00+09:00",
+   "desc": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "その技術、実は問題だらけ？ 情シス、エンジニアを騒がせた2026年のIT論争",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
+   "date": "2026-12-28T07:00:00+09:00",
+   "desc": "AIがコードを書く時代になっても、悩みは尽きない。長年の定番技術にもツッコミが入り、昔のCPUが再び話題になるなど、2026年のIT業界は何かと騒がしかった。今回は「金曜Black★ピット」の人気記事10本で、そんな1年を振り返ってみよう。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-28T04:32:22+09:00",
+   "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "date": "2026-12-28T02:00:00+09:00",
+   "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s persona",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "date": "2026-12-27T12:00:00+09:00",
+   "desc": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based R",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "date": "2026-12-27T08:00:00+09:00",
+   "desc": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+   "date": "2026-12-27T08:00:00+09:00",
+   "desc": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+   "date": "2026-12-27T08:00:00+09:00",
+   "desc": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+   "date": "2026-12-27T08:00:00+09:00",
+   "desc": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "date": "2026-12-27T06:30:32+09:00",
+   "desc": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers ",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "date": "2026-12-27T03:25:12+09:00",
+   "desc": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  }
+ ]
+}
