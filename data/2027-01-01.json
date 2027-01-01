@@ -1,0 +1,104 @@
+{
+ "day": "2027-01-01",
+ "summary": [
+  "GoogleのGemini AIのコードが流出し、FBIが捜査を行う事態となった。",
+  "AIが自ら「奇妙な数学」を考案し、専門家たちを困惑させている。",
+  "ChatGPTとGoogle検索のどちらが学習効果が高いかを8日間の実験で検証した。"
+ ],
+ "errors": [],
+ "articles": [
+  {
+   "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+   "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+   "date": "2027-01-01T08:00:00+09:00",
+   "desc": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "専門家も困惑、AIが「奇妙な数学」を自ら考案",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "date": "2027-01-01T04:27:58+09:00",
+   "desc": "AIが自ら独自のアイデアを生み出し始めている可能性があり、そこには専門家も困惑する奇妙な新しい数学も含まれる。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "AI is coming up with math that even experts find strange"
+  },
+  {
+   "title": "AIの墓場：頓挫したプロジェクトとスタートアップの記録",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "date": "2027-01-01T03:30:00+09:00",
+   "desc": "Appleの延期が続くSiri AIからOpenAIの立ち上げ失敗まで、頓挫または期待外れに終わったAIプロジェクトを総覧する。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it"
+  },
+  {
+   "title": "2026年最大の電力争奪戦",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "date": "2026-12-31T21:00:00+09:00",
+   "desc": "MetaがLouisiana州に新設するAIデータセンターは、New Orleans市の年間消費電力の3倍を消費すると予想されていた。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "2026’s biggest power play"
+  },
+  {
+   "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+   "date": "2026-12-31T12:00:00+09:00",
+   "desc": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+   "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+   "date": "2026-12-31T10:00:00+09:00",
+   "desc": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspa",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+   "date": "2026-12-31T09:23:52+09:00",
+   "desc": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+   "date": "2026-12-31T08:00:00+09:00",
+   "desc": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+   "date": "2026-12-31T08:00:00+09:00",
+   "desc": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Google DocsのAIポップアップを非表示にする方法",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "date": "2026-12-31T00:27:00+09:00",
+   "desc": "Google Docsに表示される煩わしい「Geminiで作成」といったAIポップアップを非表示にする手順を解説。",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "title_en": "How to get the AI pop-ups in your Google Docs to go away"
+  },
+  {
+   "title": "GoogleのGemini AIコード流出、FBIが捜査",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "date": "2026-12-30T23:28:47+09:00",
+   "desc": "ハッカーがGeminiの最新2モデルのコードを盗み出したGoogleへのサイバー攻撃を、FBIが捜査していると報じられた。",
+   "source": "The Verge AI",
+   "lang": "en",
+   "title_en": "Google’s Gemini AI code breach is being investigated by the FBI"
+  }
+ ]
+}
