@@ -1,0 +1,79 @@
+{
+ "day": "2027-01-02",
+ "summary": null,
+ "errors": [],
+ "articles": [
+  {
+   "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+   "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+   "date": "2027-01-02T08:00:00+09:00",
+   "desc": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "date": "2027-01-02T06:08:31+09:00",
+   "desc": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of th",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+   "date": "2027-01-02T05:00:00+09:00",
+   "desc": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "date": "2027-01-02T03:00:00+09:00",
+   "desc": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to re",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "date": "2027-01-02T01:56:47+09:00",
+   "desc": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "date": "2027-01-01T22:00:00+09:00",
+   "desc": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed A",
+   "source": "The Verge AI",
+   "lang": "en"
+  },
+  {
+   "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+   "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+   "date": "2027-01-01T08:00:00+09:00",
+   "desc": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+   "source": "ITmedia AI+",
+   "lang": "ja"
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "date": "2027-01-01T04:27:58+09:00",
+   "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  },
+  {
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "date": "2027-01-01T03:30:00+09:00",
+   "desc": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "source": "TechCrunch AI",
+   "lang": "en"
+  }
+ ]
+}
